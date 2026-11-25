@@ -156,6 +156,7 @@ hl.config({
         -- Mouse
         follow_mouse = 2,
         float_switch_override_focus = 0,
+        accel_profile = "flat",
 
         touchpad = {
             natural_scroll = true
